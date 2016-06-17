@@ -5,13 +5,19 @@ This wiki will take you through the trials and tribulations of getting a Quality
 ### Purpose
 The purpose of this project is to practice the quality assurance lifecycle from inception (I found a bug!) through completion (the bug is dead!).
 
-### Training Modules
-Bug Lifecycle  
+## Training Modules
+### General
 Feature Lifecycle  
-Bug Creation  
+Bug Lifecycle  
 New Feature Creation  
+Bug Creation  
 Teams, Severity, and Timelines  
 Sprints, Milestones, and Build Numbers  
 Regression Testing  
+
+### Games
 Checklists  
-Playthroughs
+Playthroughs  
+
+### Software
+Coming soon...
